@@ -7834,7 +7834,7 @@
  },
  "ebay:v1|315379018877|0": {
   "first_seen": "2026-10-23",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "recorded_at": "2026-10-23T15:40:36Z",
   "title": "\u2705FIT Toyota Land Cruiser LJ70/71/73/77/78 2LTE 2.4TD MT 90-93 Aluminum Radiator",
   "url": "https://www.ebay.co.uk/itm/315379018877?fits=Car+Make%3AToyota&_skw=toyota+2lte+engine&hash=item496e0dec7d:g:UGQAAOSw~wtmSuqV"
@@ -9045,7 +9045,7 @@
  },
  "ebay:v1|336801894823|0": {
   "first_seen": "2026-09-19",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-20",
   "recorded_at": "2026-09-19T14:11:24Z",
   "title": "23600-59266 Fuel Injector 4PCS for Toyota Hilux Hiace 3.0 Litre 5l Diesel Engine",
   "url": "https://www.ebay.com.au/itm/336801894823?_skw=toyota+5l+diesel+engine&hash=item4e6af511a7:g:30AAAeSwXf5qrn8S"
@@ -10571,14 +10571,14 @@
  },
  "ebay:v1|377445320094|0": {
   "first_seen": "2026-10-23",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "recorded_at": "2026-10-23T15:40:36Z",
   "title": "Radiator for Toyota Land Cruiser LJ70/71/73/77/78 2LTE 2.4TD Auto 1990-1993",
   "url": "https://www.ebay.co.uk/itm/377445320094?fits=Car+Make%3AToyota&_skw=toyota+2lte+engine&hash=item57e17e859e:g:ibgAAeSwskFqjQH6"
  },
  "ebay:v1|377445321783|0": {
   "first_seen": "2026-10-23",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "recorded_at": "2026-10-23T15:40:36Z",
   "title": "Radiator for Toyota Land Cruiser LJ70/71/73/77/78 2LTE 2.4TD MT 1990-1993",
   "url": "https://www.ebay.co.uk/itm/377445321783?fits=Car+Make%3AToyota&_skw=toyota+2lte+engine&hash=item57e17e8c37:g:Q8UAAeSwtFxqjQKV"
@@ -21110,6 +21110,13 @@
   "recorded_at": "2026-09-17T01:06:45Z",
   "title": "2lte Engine for sale | eBay",
   "url": "https://www.ebay.com/sch/i.html?_nkw=2lte+engine&_sop=12"
+ },
+ "web:https://www.ebay.com/sch/i.html?_nkw=toyota+2l-te": {
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20",
+  "recorded_at": "2026-12-20T20:30:06Z",
+  "title": "Toyota 2l-Te for sale | eBay",
+  "url": "https://www.ebay.com/sch/i.html?_nkw=toyota+2l-te"
  },
  "web:https://www.ebay.com/sch/i.html?_nkw=toyota+diesel+engine&_pgn=1&_sacat=33615&cnm=Complete+Engines": {
   "first_seen": "2026-12-06",
